@@ -1,0 +1,1283 @@
+{
+  "id": "n3-2026-07",
+  "level": "N3",
+  "year": 2026,
+  "month": 7,
+  "title": "2026 年 7 月",
+  "edition": "回忆版",
+  "notice": "本场为回忆版。已核对 24 题，可作答计分。其余 49 题保留可确认的文字，缺项在题目下方标明。",
+  "sections": [
+    {
+      "id": 1,
+      "name": "問題1　漢字読み",
+      "kind": "vocab",
+      "instruction": "下線の言葉の読み方として最もよいものを一つ選びなさい。",
+      "passages": [],
+      "questions": [
+        {
+          "number": 1,
+          "sourceNumber": 1,
+          "prompt": "コンピューターで__計算__します。",
+          "options": [
+            "",
+            "けいさん",
+            "",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "本地卷只列出一个选项，其余三项未找到可相互核对的原文"
+        },
+        {
+          "number": 2,
+          "sourceNumber": 2,
+          "prompt": "__浅い__ほうの容器をください。",
+          "options": [
+            "まるい",
+            "ふかい",
+            "かるい",
+            "あさい"
+          ],
+          "answer": 4,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「浅い」读「あさい」，指容器深度小，与「深い」相对。"
+          }
+        },
+        {
+          "number": 3,
+          "sourceNumber": 3,
+          "prompt": "兄は車の__広告__を作る仕事をしている。",
+          "options": [
+            "こうこく",
+            "",
+            "",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "本地卷只列出一个选项，其余三项未找到可相互核对的原文"
+        },
+        {
+          "number": 4,
+          "sourceNumber": 4,
+          "prompt": "この店のチーズは__種類__が多い。",
+          "options": [
+            "しゅるい",
+            "しゅれい",
+            "しゅうるい",
+            "しゅうれい"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「種類」读「しゅるい」。「種」读短音「しゅ」，「類」读「るい」。"
+          }
+        },
+        {
+          "number": 5,
+          "sourceNumber": 5,
+          "prompt": "今日は本田さんが__勝った__そうです。",
+          "options": [
+            "",
+            "かった",
+            "",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "本地卷只列出一个选项，其余三项未找到可相互核对的原文"
+        },
+        {
+          "number": 6,
+          "sourceNumber": 6,
+          "prompt": "__悲しい__ときは、いつもここに来て海を見ていました。",
+          "options": [
+            "",
+            "",
+            "かなしい",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "本地卷只列出一个选项，其余三项未找到可相互核对的原文"
+        },
+        {
+          "number": 7,
+          "sourceNumber": 7,
+          "prompt": "きちんと__整理__したほうがいいですよ。",
+          "options": [
+            "",
+            "",
+            "",
+            "せいり"
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "本地卷只列出一个选项，其余三项未找到可相互核对的原文"
+        },
+        {
+          "number": 8,
+          "sourceNumber": 8,
+          "prompt": "3歳の子どもの身長の__平均__はどのくらいですか。",
+          "options": [
+            "",
+            "",
+            "へいきん",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "本地卷只列出一个选项，其余三项未找到可相互核对的原文"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "問題2　表記",
+      "kind": "vocab",
+      "instruction": "下線の言葉を漢字や片仮名で書くとき、最もよいものを一つ選びなさい。",
+      "passages": [],
+      "questions": [
+        {
+          "number": 9,
+          "sourceNumber": 9,
+          "prompt": "鍋に__あぶら__を入れてください。",
+          "options": [
+            "",
+            "",
+            "油",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "本地卷只列出一个选项，其余三项未找到可相互核对的原文"
+        },
+        {
+          "number": 10,
+          "sourceNumber": 10,
+          "prompt": "その話を聞いて、みんな涙を__ながした__。",
+          "options": [
+            "",
+            "流した",
+            "",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "本地卷只列出一个选项，其余三项未找到可相互核对的原文"
+        },
+        {
+          "number": 11,
+          "sourceNumber": 11,
+          "prompt": "この二つはよく似ているので、__くべつ__しにくい。",
+          "options": [
+            "区別",
+            "",
+            "",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "本地卷只列出一个选项，其余三项未找到可相互核对的原文"
+        },
+        {
+          "number": 12,
+          "sourceNumber": 12,
+          "prompt": "早く__つつんで__ください。",
+          "options": [
+            "運んで",
+            "結んで",
+            "包んで",
+            "選んで"
+          ],
+          "answer": 3,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「つつむ」写作「包む」，て形为「包んで」。"
+          }
+        },
+        {
+          "number": 13,
+          "sourceNumber": 13,
+          "prompt": "これは社長の__めいれい__です。",
+          "options": [
+            "",
+            "",
+            "",
+            "命令"
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "本地卷只列出一个选项，其余三项未找到可相互核对的原文"
+        },
+        {
+          "number": 14,
+          "sourceNumber": 14,
+          "prompt": "その交差点を__うせつ__してください。",
+          "options": [
+            "",
+            "右折",
+            "",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "本地卷只列出一个选项，其余三项未找到可相互核对的原文"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "問題3　文脈規定",
+      "kind": "vocab",
+      "instruction": "（　）に入れるのに最もよいものを一つ選びなさい。",
+      "passages": [],
+      "questions": [
+        {
+          "number": 15,
+          "sourceNumber": 15,
+          "prompt": "手を洗った後は、そこのコップを使って（　）をしてください。",
+          "options": [
+            "あくび",
+            "いびき",
+            "うがい",
+            "しゃっくり"
+          ],
+          "answer": 3,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "洗完手用杯子漱口，固定说法是「うがいをする」。"
+          }
+        },
+        {
+          "number": 16,
+          "sourceNumber": 16,
+          "prompt": "昨日友達と行った映画館はとてもすいていて、（　）が多かった。",
+          "options": [
+            "不要",
+            "欠席",
+            "不足",
+            "空席"
+          ],
+          "answer": 4,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "电影院很空，有很多空座位。「空席」指没有人坐的座位。"
+          }
+        },
+        {
+          "number": 17,
+          "sourceNumber": 17,
+          "prompt": "最近洗濯機の（　）がよくないので、新しいのを買うつもりです。",
+          "options": [
+            "環境",
+            "調子",
+            "事情",
+            "都合"
+          ],
+          "answer": 2,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「調子がよくない」用于机器时表示运行状态不佳。这里说洗衣机不好用，准备换新。"
+          }
+        },
+        {
+          "number": 18,
+          "sourceNumber": 18,
+          "prompt": "その映画は、内容はよく覚えているが（　）が思い出せない。",
+          "options": [
+            "フィルム",
+            "タイトル",
+            "チケット",
+            "イメージ"
+          ],
+          "answer": 2,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "还记得电影情节，却想不起片名。「タイトル」指作品名称。"
+          }
+        },
+        {
+          "number": 19,
+          "sourceNumber": 19,
+          "prompt": "明日のスピーチでメモを見ないで話すために、文章を全部（　）した。",
+          "options": [
+            "納得",
+            "学習",
+            "暗記",
+            "観察"
+          ],
+          "answer": 3,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "演讲时不看笔记，需要事先把文章全部背下来。「暗記する」表示背熟。"
+          }
+        },
+        {
+          "number": 20,
+          "sourceNumber": 20,
+          "prompt": "暗い所から急に明るい所に出たので、（　）目を閉じてしまった。",
+          "options": [
+            "まぶしくて",
+            "きびしくて",
+            "めずらしくて",
+            "あたたかくて"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "突然从暗处到亮处，光线刺眼，忍不住闭上了眼睛。「まぶしい」表示刺眼。"
+          }
+        },
+        {
+          "number": 21,
+          "sourceNumber": 21,
+          "prompt": "危ないですから、自転車のハンドルを（　）握ってください。",
+          "options": [
+            "ぴったり",
+            "しっかり",
+            "はっきり",
+            "うっかり"
+          ],
+          "answer": 2,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「しっかり握る」表示握紧、握牢。这里提醒骑车人握紧车把。"
+          }
+        },
+        {
+          "number": 22,
+          "sourceNumber": 22,
+          "prompt": "祖父は長い間、村のために働いてきたので、村の人たちからとても（　）されている。",
+          "options": [
+            "尊敬",
+            "賛成",
+            "愛用",
+            "遠慮"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "祖父长期为村里做事，受到村民尊敬。「尊敬される」是被动形式。"
+          }
+        },
+        {
+          "number": 23,
+          "sourceNumber": 23,
+          "prompt": "風邪で熱があるので、ベッドから起きて歩くと、体が（　）します。",
+          "options": [
+            "はらはら",
+            "きょろきょろ",
+            "ふらふら",
+            "うろうろ"
+          ],
+          "answer": 3,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "发烧后站立不稳、走路摇晃，用「ふらふらする」。"
+          }
+        },
+        {
+          "number": 24,
+          "sourceNumber": 24,
+          "prompt": "この薬は、歯の痛みを（　）ことができるそうです。",
+          "options": [
+            "隠す",
+            "壊す",
+            "下ろす",
+            "抑える"
+          ],
+          "answer": 4,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「痛みを抑える」表示缓解疼痛，符合药物的作用。"
+          }
+        },
+        {
+          "number": 25,
+          "sourceNumber": 25,
+          "prompt": "雪のない時期でも、最近の技術では（　）雪を降らせることができる。",
+          "options": [
+            "消極的に",
+            "人工的に",
+            "抽象的に",
+            "代表的に"
+          ],
+          "answer": 2,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「人工的に雪を降らせる」表示通过技术手段人工降雪。"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "問題4　言い換え類義",
+      "kind": "vocab",
+      "instruction": "下線の言葉と意味が最も近いものを一つ選びなさい。",
+      "passages": [],
+      "questions": [
+        {
+          "number": 26,
+          "sourceNumber": 26,
+          "prompt": "思っていたより__らくな__アルバイトだった。",
+          "options": [
+            "",
+            "簡単な",
+            "",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "本地卷只列出一个选项，其余三项未找到可相互核对的原文"
+        },
+        {
+          "number": 27,
+          "sourceNumber": 27,
+          "prompt": "彼は何か__しゃべって__いるようです。",
+          "options": [
+            "話して",
+            "",
+            "",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "本地卷只列出一个选项，其余三项未找到可相互核对的原文"
+        },
+        {
+          "number": 28,
+          "sourceNumber": 28,
+          "prompt": "この写真では実際の__サイズ__が分かりません。",
+          "options": [
+            "",
+            "",
+            "大きさ",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "本地卷只列出一个选项，其余三项未找到可相互核对的原文"
+        },
+        {
+          "number": 29,
+          "sourceNumber": 29,
+          "prompt": "来月から__多少__忙しくなりそうです。",
+          "options": [
+            "ちょっと",
+            "",
+            "",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "本地卷只列出一个选项，其余三项未找到可相互核对的原文"
+        },
+        {
+          "number": 30,
+          "sourceNumber": 30,
+          "prompt": "山下さんが部品を__交換して__くれました。",
+          "options": [
+            "",
+            "",
+            "",
+            "取りかえて"
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "本地卷只列出一个选项，其余三项未找到可相互核对的原文"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "問題5　用法",
+      "kind": "vocab",
+      "instruction": "次の言葉の使い方として最もよいものを一つ選びなさい。",
+      "passages": [],
+      "questions": [
+        {
+          "number": 31,
+          "sourceNumber": 31,
+          "prompt": "看板",
+          "options": [
+            "",
+            "",
+            "",
+            "薬局は、あの赤い大きな看板があるお店です。"
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "已核对考查词和一个例句，另三个例句缺少可核对的原文"
+        },
+        {
+          "number": 32,
+          "sourceNumber": 32,
+          "prompt": "募集",
+          "options": [
+            "",
+            "新しくできたスーパーでアルバイトを募集している。",
+            "",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "已核对考查词和一个例句，另三个例句缺少可核对的原文"
+        },
+        {
+          "number": 33,
+          "sourceNumber": 33,
+          "prompt": "消費",
+          "options": [
+            "",
+            "",
+            "私たちは毎日、電気やガスなどのエネルギーを消費している。",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "已核对考查词和一个例句，另三个例句缺少可核对的原文"
+        },
+        {
+          "number": 34,
+          "sourceNumber": 34,
+          "prompt": "知り合う",
+          "options": [
+            "",
+            "",
+            "",
+            "中村さんとは、2年前に友達の結婚式で知り合いました。"
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "已核对考查词和一个例句，另三个例句缺少可核对的原文"
+        },
+        {
+          "number": 35,
+          "sourceNumber": 35,
+          "prompt": "内側",
+          "options": [
+            "部屋の内側から鍵がかかっているので、中に入れません。",
+            "",
+            "",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "已核对考查词和一个例句，另三个例句缺少可核对的原文"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "問題1　文法形式の判断",
+      "kind": "grammar",
+      "instruction": "（　）に入れるのに最もよいものを一つ選びなさい。",
+      "passages": [],
+      "questions": [
+        {
+          "number": 36,
+          "sourceNumber": 1,
+          "prompt": "私は、子どものための料理教室を開いている。料理の楽しさを子どもたち（　）知ってほしいと思っているからだ。",
+          "options": [
+            "",
+            "に",
+            "",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "本地卷只列出一个选项，其余三项未找到可相互核对的原文"
+        },
+        {
+          "number": 37,
+          "sourceNumber": 2,
+          "prompt": "昨日、花野市で人気バンド「XZ」のコンサートが行われ、会場には10代、20代の若者（　）中心にたくさんの客が集まった。",
+          "options": [
+            "を",
+            "",
+            "",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "本地卷只列出一个选项，其余三项未找到可相互核对的原文"
+        },
+        {
+          "number": 38,
+          "sourceNumber": 3,
+          "prompt": "兄は、うちから歩いて10分（　）高校に通っている。",
+          "options": [
+            "",
+            "",
+            "",
+            "ぐらいの"
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "解析只解释了部分成分，另外三项的完整写法与排列未能核实"
+        },
+        {
+          "number": 39,
+          "sourceNumber": 4,
+          "prompt": "3か月前から週に2回、コンビニでアルバイトをしている。覚えることが多くて最初は大変だったが、（　）仕事に慣れてきた。",
+          "options": [
+            "結局",
+            "さっき",
+            "今にも",
+            "ようやく"
+          ],
+          "answer": 4,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "起初要记的事情很多，过了一段时间才适应。「ようやく」表示经过努力终于实现。"
+          }
+        },
+        {
+          "number": 40,
+          "sourceNumber": 5,
+          "prompt": "うちの近くにあるラーメン屋は、とても人気があって、いつ食べに（　）込んでいる。",
+          "options": [
+            "行って",
+            "行けば",
+            "行っても",
+            "行くのに"
+          ],
+          "answer": 3,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「いつ～ても」表示无论何时都如此。这家店不论什么时候去都很拥挤。"
+          }
+        },
+        {
+          "number": 41,
+          "sourceNumber": 6,
+          "prompt": "妹は飛行機が好きだ。飛行機を見る（　）毎週空港へ通っている。",
+          "options": [
+            "ときだけに",
+            "ためだけに",
+            "ときにしか",
+            "ためにしか"
+          ],
+          "answer": 2,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「見るためだけに」表示只为了看飞机。「しか」通常要与否定形式搭配。"
+          }
+        },
+        {
+          "number": 42,
+          "sourceNumber": 7,
+          "prompt": "「ううん、パン屋が（　）知らなかったよ。」",
+          "options": [
+            "できたのも",
+            "できたのは",
+            "できるのか",
+            "できるのを"
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "四个选项已核对，原卷缺少对话上句，网络转录的上句不同"
+        },
+        {
+          "number": 43,
+          "sourceNumber": 8,
+          "prompt": "「山下先生、お久しぶりです。また先生に（　）うれしいです。」",
+          "options": [
+            "拝見できて",
+            "ごらんになれて",
+            "お目にかかれて",
+            "お会いになれて"
+          ],
+          "answer": 3,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "见到老师时，用「会う」的自谦语「お目にかかる」。这里是能再见到老师很高兴。"
+          }
+        },
+        {
+          "number": 44,
+          "sourceNumber": 9,
+          "prompt": "昨日美容院に行ったのだが、予約した時間に着いたのに、30分以上（　）。",
+          "options": [
+            "待たれた",
+            "待たされた",
+            "",
+            "待ってくれた"
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "第 3 项在两份资料中写法不同，原卷缺少该项"
+        },
+        {
+          "number": 45,
+          "sourceNumber": 10,
+          "prompt": "「ありがとうございます。木村先輩がいろいろアドバイスしてくださった（　）。」",
+          "options": [
+            "",
+            "",
+            "",
+            "おかげで"
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "对话上句和三个选项缺失，第 4 项与本地题干中的词尾也不一致"
+        },
+        {
+          "number": 46,
+          "sourceNumber": 11,
+          "prompt": "革の靴にこのクリームを塗ると、汚れが（　）。",
+          "options": [
+            "つかなくする",
+            "つきにくくなる",
+            "つかなくてもいい",
+            "つきにくいほうがいい"
+          ],
+          "answer": 2,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「つきにくくなる」描述变化，表示涂过鞋油后，污垢变得不容易附着。"
+          }
+        },
+        {
+          "number": 47,
+          "sourceNumber": 12,
+          "prompt": "「この荷物、私たちだけで倉庫まで運ぶのは大変ですね。山野さんにも（　）。」",
+          "options": [
+            "手伝ってあげましょうか",
+            "手伝ってあげられませんか",
+            "手伝ってもらいましょうか",
+            "手伝ってもらえませんか"
+          ],
+          "answer": 3,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "两个人搬行李有困难，所以提议请山野也来帮忙。「～てもらいましょうか」表示提议请别人做某事。"
+          }
+        },
+        {
+          "number": 48,
+          "sourceNumber": 13,
+          "prompt": "私は毎年東山公園で行われる夏祭りに行くのを楽しみにしているのだが、今年はその時期に海外出張の予定があって、（　）。",
+          "options": [
+            "行けそうにない",
+            "行けるに違いない",
+            "",
+            "行ってもかまわない"
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "第 3 项是否含助词「が」在两份资料中不一致，原卷无法核实"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "問題2　文の組み立て",
+      "kind": "grammar",
+      "instruction": "言葉を並べ替え、★に入るものを一つ選びなさい。",
+      "passages": [],
+      "questions": [
+        {
+          "number": 49,
+          "sourceNumber": 14,
+          "prompt": "自分にとってはストレスになる　＿＿　＿＿　＿＿　＿＿　わからない。",
+          "options": [
+            "ことでも",
+            "同じように感じる",
+            "ほかの人が",
+            "かどうかは"
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "本地卷未标 ★，两份转录的星号位置不同",
+          "instruction": "原卷只保留了排列结果，★ 的位置待核实。"
+        },
+        {
+          "number": 50,
+          "sourceNumber": 15,
+          "prompt": "今日行われる予定だったマラソン大会が、昨日　＿＿　＿＿　★　＿＿　中止になってしまった。",
+          "options": [
+            "の",
+            "から",
+            "で",
+            "大雪"
+          ],
+          "answer": 4,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "order": [
+              2,
+              1,
+              4,
+              3
+            ]
+          }
+        },
+        {
+          "number": 51,
+          "sourceNumber": 16,
+          "prompt": "兄は数学が大好きで、　＿＿　＿＿　★　＿＿　はないとよく言っている。",
+          "options": [
+            "ほど",
+            "もの",
+            "面白い",
+            "数学"
+          ],
+          "answer": 3,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "order": [
+              4,
+              1,
+              3,
+              2
+            ]
+          }
+        },
+        {
+          "number": 52,
+          "sourceNumber": 17,
+          "prompt": "息子の誕生日に、前から欲しいと言っていたゲームをプレゼントした。包みを開けて、　＿＿　＿＿　★　＿＿　見て、私もうれしくなった。",
+          "options": [
+            "息子を",
+            "している",
+            "うれしそうな",
+            "顔を"
+          ],
+          "answer": 2,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "order": [
+              3,
+              4,
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "number": 53,
+          "sourceNumber": 18,
+          "prompt": "私の実家は、電車の駅からもバス停からも遠い　＿＿　＿＿　★　＿＿　のに不便だ。",
+          "options": [
+            "と",
+            "ので",
+            "生活する",
+            "車やバイクがない"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "order": [
+              2,
+              4,
+              1,
+              3
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "問題3　文章の文法",
+      "kind": "grammar",
+      "instruction": "文章全体の内容を考えて、指定された番号に入るものを一つ選びなさい。",
+      "passages": [],
+      "questions": [
+        {
+          "number": 54,
+          "sourceNumber": 19,
+          "prompt": "【19】に入るものはどれですか。",
+          "options": [
+            "",
+            "売られていたのです",
+            "",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "缺少整篇填空文章和三个选项，现有转录无法逐字核实"
+        },
+        {
+          "number": 55,
+          "sourceNumber": 20,
+          "prompt": "【20】に入るものはどれですか。",
+          "options": [
+            "",
+            "",
+            "",
+            "例えば"
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "缺少整篇填空文章和三个选项，现有转录无法逐字核实"
+        },
+        {
+          "number": 56,
+          "sourceNumber": 21,
+          "prompt": "【21】に入るものはどれですか。",
+          "options": [
+            "",
+            "",
+            "買ってみました",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "缺少整篇填空文章和三个选项，现有转录无法逐字核实"
+        },
+        {
+          "number": 57,
+          "sourceNumber": 22,
+          "prompt": "【22】に入るものはどれですか。",
+          "options": [
+            "が",
+            "",
+            "",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "缺少整篇填空文章和三个选项，现有转录无法逐字核实"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "問題4　内容理解・短文",
+      "kind": "reading",
+      "instruction": "次の文章を読んで、問いに対する答えとして最もよいものを一つ選びなさい。",
+      "passages": [],
+      "questions": [
+        {
+          "number": 58,
+          "sourceNumber": 23,
+          "prompt": "",
+          "options": [
+            "本棚の本が欲しい人が1回に持ち帰ることができる本の数は、決まっている。",
+            "",
+            "",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "缺少阅读原文、设问和三个选项，现有转录无法逐字核实"
+        },
+        {
+          "number": 59,
+          "sourceNumber": 24,
+          "prompt": "",
+          "options": [
+            "",
+            "",
+            "",
+            "店員が遠くにいるときは、「お願いしまーす」と呼ぶといい。"
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "缺少阅读原文、设问和三个选项，现有转录无法逐字核实"
+        },
+        {
+          "number": 60,
+          "sourceNumber": 25,
+          "prompt": "",
+          "options": [
+            "",
+            "",
+            "記事を読んで問題ないかチェックし、どの写真を使いたいか返事をすること。",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "缺少阅读原文、设问和三个选项，现有转录无法逐字核实"
+        },
+        {
+          "number": 61,
+          "sourceNumber": 26,
+          "prompt": "",
+          "options": [
+            "",
+            "今も昔も町と同じ名前の橋がないのに、町名に「橋」がついていること。",
+            "",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "缺少阅读原文、设问和三个选项，现有转录无法逐字核实"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "問題5　内容理解・中文",
+      "kind": "reading",
+      "instruction": "次の文章を読んで、問いに対する答えとして最もよいものを一つ選びなさい。",
+      "passages": [],
+      "questions": [
+        {
+          "number": 62,
+          "sourceNumber": 27,
+          "prompt": "",
+          "options": [
+            "",
+            "",
+            "",
+            "客に「最後の一つ」と言ったことで、買わないほうがいいと思わせてしまったから"
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "阅读原文和设问缺失，唯一印出的选项编号与答案表也不一致"
+        },
+        {
+          "number": 63,
+          "sourceNumber": 28,
+          "prompt": "",
+          "options": [
+            "",
+            "",
+            "",
+            "客が商品を買ったあと"
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "缺少阅读原文、设问和三个选项，现有转录无法逐字核实"
+        },
+        {
+          "number": 64,
+          "sourceNumber": 29,
+          "prompt": "",
+          "options": [
+            "客に満足感を与える言葉",
+            "",
+            "",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "缺少阅读原文、设问和三个选项，现有转录无法逐字核实"
+        },
+        {
+          "number": 65,
+          "sourceNumber": 30,
+          "prompt": "",
+          "options": [
+            "",
+            "",
+            "落葉樹が葉を落とす時期",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "缺少阅读原文、设问和三个选项，现有转录无法逐字核实"
+        },
+        {
+          "number": 66,
+          "sourceNumber": 31,
+          "prompt": "",
+          "options": [
+            "",
+            "都会には、夜になっても暗くならない場所があるから",
+            "",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "缺少阅读原文、设问和三个选项，现有转录无法逐字核实"
+        },
+        {
+          "number": 67,
+          "sourceNumber": 32,
+          "prompt": "",
+          "options": [
+            "",
+            "",
+            "",
+            "都会の環境が落葉樹に与える影響"
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "缺少阅读原文、设问和三个选项，现有转录无法逐字核实"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "問題6　内容理解・長文",
+      "kind": "reading",
+      "instruction": "次の文章を読んで、問いに対する答えとして最もよいものを一つ選びなさい。",
+      "passages": [],
+      "questions": [
+        {
+          "number": 68,
+          "sourceNumber": 33,
+          "prompt": "",
+          "options": [
+            "",
+            "",
+            "赤ちゃんが泣き続けて眠らないことで、親の体と心に悪い影響が出る問題",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "缺少阅读原文、设问和三个选项，现有转录无法逐字核实"
+        },
+        {
+          "number": 69,
+          "sourceNumber": 34,
+          "prompt": "",
+          "options": [
+            "親に運ばれているときに、自然に静かになること",
+            "",
+            "",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "阅读原文和设问缺失，唯一印出的选项编号与答案表也不一致"
+        },
+        {
+          "number": 70,
+          "sourceNumber": 35,
+          "prompt": "",
+          "options": [
+            "",
+            "",
+            "親に抱かれて寝ている状態から、一人で寝ている状態への変化",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "缺少阅读原文、设问和三个选项，现有转录无法逐字核实"
+        },
+        {
+          "number": 71,
+          "sourceNumber": 36,
+          "prompt": "",
+          "options": [
+            "",
+            "5分ぐらい抱いて歩き、寝始めたら8分ぐらい座って待ち、速くベッドに置く",
+            "",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "缺少阅读原文、设问和三个选项，现有转录无法逐字核实"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "問題7　情報検索",
+      "kind": "reading",
+      "instruction": "次の文章を読んで、問いに対する答えとして最もよいものを一つ選びなさい。",
+      "passages": [],
+      "questions": [
+        {
+          "number": 72,
+          "sourceNumber": 37,
+          "prompt": "",
+          "options": [
+            "",
+            "3月31日までにインターネットで申し込み、4月3日までに窓口で料金を支払う",
+            "",
+            ""
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "缺少原卷中的通知、设问和三个选项"
+        },
+        {
+          "number": 73,
+          "sourceNumber": 38,
+          "prompt": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answer": null,
+          "passage": -1,
+          "complete": false,
+          "note": "只保留了 A 至 D 四个代号，缺少通知、设问和代号对应的内容"
+        }
+      ]
+    }
+  ]
+}

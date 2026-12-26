@@ -157,21 +157,37 @@ def inspect_paper(paper, *, partial=False):
         meta['edition'] = paper['edition']
     meta.update(questions=number, complete=number-len(pending), sections=len(paper['sections']))
     meta.update({kind: counts[kind] for kind in KINDS})
-    return meta, dict(**meta, source=paper['source'], pending=pending, illustrated=illustrated,
+    return meta, dict(**meta, source=paper.get('source', ''), pending=pending, illustrated=illustrated,
                       solutions=dict(references), reviewNumbers=cautions)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--source', type=Path, default=SOURCE, help='UTF-8 JSON or JSON.gz')
+    source = parser.add_mutually_exclusive_group()
+    source.add_argument('--source', type=Path, help='UTF-8 JSON or JSON.gz')
+    source.add_argument('--from-site', action='store_true', help='Use the published papers in public/content')
     parser.add_argument('--partial', action='store_true', help='Allow a subset of levels and question types')
     parser.add_argument('--export', type=Path, help='Write an editable JSON copy and exit')
     parser.add_argument('--check', action='store_true', help='Compare the site with the source without writing')
     args = parser.parse_args()
-    if not args.source.is_file():
-        parser.error('找不到题库文件。请用 --source 指定 JSON 或 JSON.gz 文件。')
-    raw = args.source.read_bytes()
-    data = json.loads(gzip.decompress(raw) if args.source.suffix == '.gz' else raw)
+    use_site = args.from_site or (args.source is None and not SOURCE.exists())
+    if use_site:
+        files = sorted((CONTENT / 'papers').glob('*.json'))
+        papers = []
+        for path in files:
+            paper = json.loads(path.read_text(encoding='utf-8'))
+            if paper['id'] != path.stem:
+                raise ValueError(f'Paper ID does not match filename: {path.name}')
+            papers.append(paper)
+        if not papers:
+            parser.error('找不到分卷文件。请用 --source 指定 JSON 或 JSON.gz 文件。')
+        data = dict(format=2, papers=papers)
+    else:
+        path = args.source or SOURCE
+        if not path.is_file():
+            parser.error('找不到指定的题库文件。')
+        raw = path.read_bytes()
+        data = json.loads(gzip.decompress(raw) if path.suffix == '.gz' else raw)
     if data['format'] != 2:
         raise ValueError('Unexpected input format')
     if args.export:
@@ -194,14 +210,19 @@ def main():
                   byKind={k: sum(m[k] for m in metadata) for k in KINDS},
                   solutions=dict(sum((Counter(r['solutions']) for r in rows), Counter())),
                   details=list(rows))
-    outputs = [(CONTENT / 'papers' / (p['id'] + '.json'), p) for p in papers]
-    outputs.extend([(CONTENT / 'manifest.json', manifest), (REPORT, report)])
+    # Source filenames and review notes are local metadata, not web assets.
+    fields = ('id', 'level', 'year', 'month', 'title', 'edition', 'notice', 'sections')
+    outputs = [(CONTENT / 'papers' / (p['id'] + '.json'),
+                {field: p[field] for field in fields if field in p}) for p in papers]
+    outputs.append((CONTENT / 'manifest.json', manifest))
+    if not use_site:
+        outputs.append((REPORT, report))
     for path, obj in outputs:
         if args.check:
             if json.loads(path.read_text(encoding='utf-8')) != obj:
                 raise ValueError(f'Stale build: {path}')
         else:
-            write_json(path, obj, path == REPORT)
+            write_json(path, obj, pretty=True)
     print(json.dumps({k: v for k, v in report.items() if k != 'details'}))
 
 

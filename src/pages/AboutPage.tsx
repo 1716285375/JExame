@@ -36,11 +36,10 @@ export function AboutPage() {
         </section>
 
         <section>
-          <h2>本地题库</h2>
+          <h2>题库和进度</h2>
           <p>
-            仓库不含试卷。把题库清单 <code>manifest.json</code> 和分卷目录 <code>papers/</code> 放在
-            <code>public/content/</code> 下。看图题的插图放在同级的 <code>figures/</code> 中。
-            也可以按 README 里的说明从 JSON 文件导入。
+            试卷、解析和插图已随网站提供，选择场次就能开始练习。
+            在线版和本地版分别保存作答记录，切换浏览器或设备不会同步进度。
           </p>
           <div style={{ marginTop: 14 }}>
             <Link to="/" className="button button-primary">回到题库</Link>

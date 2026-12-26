@@ -46,7 +46,6 @@ export interface Paper {
   title: string;
   notice?: string;
   edition?: string;
-  source: string;
   sections: Section[];
 }
 

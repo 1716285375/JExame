@@ -1,0 +1,1286 @@
+{
+  "id": "n5-2016-00",
+  "level": "N5",
+  "year": 2016,
+  "month": 0,
+  "title": "2016 年",
+  "sections": [
+    {
+      "id": 0,
+      "name": "文法形式の判断",
+      "kind": "grammar",
+      "instruction": "（　）に入れるのに最もよいものを一つ選びなさい。",
+      "passages": [],
+      "questions": [
+        {
+          "number": 1,
+          "sourceNumber": 1,
+          "prompt": "英語は世界の中で（　）います。",
+          "options": [
+            "話させて",
+            "話して",
+            "話られて",
+            "話されて"
+          ],
+          "answer": 4,
+          "passage": -1,
+          "complete": true,
+          "instruction": "（　）に入れるのに最もよいものを一つ選びなさい。",
+          "solution": {
+            "reason": "「話される」可以是「話す」的尊敬形式，应结合动作主体判断。"
+          }
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "問題1　漢字読み",
+      "kind": "vocab",
+      "instruction": "下線の言葉の読み方として最もよいものを一つ選びなさい。",
+      "passages": [],
+      "questions": [
+        {
+          "number": 2,
+          "sourceNumber": 2,
+          "prompt": "__先週__、デパートにかいものにいきました。",
+          "options": [
+            "せんしゅう",
+            "せんしゅ",
+            "ぜんしゅ",
+            "ぜんしゅう"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「先週」读「せんしゅう」，意思是上星期。"
+          }
+        },
+        {
+          "number": 3,
+          "sourceNumber": 3,
+          "prompt": "ごはんの__後__でさんぽします。",
+          "options": [
+            "あと",
+            "つぎ",
+            "うしろ",
+            "まえ"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「後」读「あと」，意思是之后。"
+          }
+        },
+        {
+          "number": 4,
+          "sourceNumber": 4,
+          "prompt": "もういちど__言って__ください。",
+          "options": [
+            "いって",
+            "たって",
+            "きって",
+            "まって"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「言って」读「いって」，意思是说，原形是「言う」。"
+          }
+        },
+        {
+          "number": 5,
+          "sourceNumber": 5,
+          "prompt": "ちかくに__山__があります。",
+          "options": [
+            "やま",
+            "いけ",
+            "うみ",
+            "かわ"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「山」读「やま」，意思是山。"
+          }
+        },
+        {
+          "number": 6,
+          "sourceNumber": 6,
+          "prompt": "このホテルはへやが__多い__です。",
+          "options": [
+            "せまい",
+            "ひろい",
+            "すくない",
+            "おおい"
+          ],
+          "answer": 4,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「多い」读「おおい」，意思是数量多。"
+          }
+        },
+        {
+          "number": 7,
+          "sourceNumber": 7,
+          "prompt": "ともだちといっしょに__学校__にいきます。",
+          "options": [
+            "がこお",
+            "がっこお",
+            "がこう",
+            "がっこう"
+          ],
+          "answer": 4,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「学校」读「がっこう」，意思是学校，「学」在「校」前发生促音变化。"
+          }
+        },
+        {
+          "number": 8,
+          "sourceNumber": 8,
+          "prompt": "えんぴつが__六本__あります。",
+          "options": [
+            "ろっぽん",
+            "ろくぽん",
+            "ろっぼん",
+            "ろくぼん"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「六本」读「ろっぽん」，意思是六根，「六」变为促音，「本」读「ぽん」。"
+          }
+        },
+        {
+          "number": 9,
+          "sourceNumber": 9,
+          "prompt": "この__新聞__はいくらですか。",
+          "options": [
+            "しんぶん",
+            "しんむん",
+            "しむん",
+            "しぶん"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「新聞」读「しんぶん」，意思是报纸。"
+          }
+        },
+        {
+          "number": 10,
+          "sourceNumber": 10,
+          "prompt": "このカメラは__安い__です。",
+          "options": [
+            "やすい",
+            "かるい",
+            "たかい",
+            "おもい"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「安い」读「やすい」，意思是便宜。"
+          }
+        },
+        {
+          "number": 11,
+          "sourceNumber": 11,
+          "prompt": "かさは__外__にあります。",
+          "options": [
+            "そと",
+            "なか",
+            "いえ",
+            "にわ"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「外」读「そと」，意思是外面。"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "問題2　表記",
+      "kind": "vocab",
+      "instruction": "下線の言葉を漢字や片仮名で書くとき、最もよいものを一つ選びなさい。",
+      "passages": [],
+      "questions": [
+        {
+          "number": 12,
+          "sourceNumber": 12,
+          "prompt": "けさ　__しゃわー__を　あびました。",
+          "options": [
+            "ツァワー",
+            "ツァウー",
+            "シャウー",
+            "シャワー"
+          ],
+          "answer": 4,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「シャワー」读「しゃわー」，意思是淋浴，注意小写的「ャ」和长音。"
+          }
+        },
+        {
+          "number": 13,
+          "sourceNumber": 13,
+          "prompt": "コーヒーを　__のみました__。",
+          "options": [
+            "餃みました",
+            "飯みました",
+            "飲みました",
+            "食みました"
+          ],
+          "answer": 3,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「飲みました」读「のみました」，意思是喝了。"
+          }
+        },
+        {
+          "number": 14,
+          "sourceNumber": 14,
+          "prompt": "あたらしい　__くるま__を　かいました。",
+          "options": [
+            "車",
+            "卓",
+            "早",
+            "真"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「車」读「くるま」，意思是汽车。"
+          }
+        },
+        {
+          "number": 15,
+          "sourceNumber": 15,
+          "prompt": "このぼうしは__1000えん__です。",
+          "options": [
+            "1000冊",
+            "1000内",
+            "1000用",
+            "1000円"
+          ],
+          "answer": 4,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「1000円」读「1000えん」，意思是一千日元。"
+          }
+        },
+        {
+          "number": 16,
+          "sourceNumber": 16,
+          "prompt": "しゅくだいが__はんぶん__おわりました。",
+          "options": [
+            "半分",
+            "羊分",
+            "半介",
+            "羊介"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「半分」读「はんぶん」，意思是一半。"
+          }
+        },
+        {
+          "number": 17,
+          "sourceNumber": 17,
+          "prompt": "わたしのうちに__きませんか__。",
+          "options": [
+            "未ませんか",
+            "木ませんか",
+            "来ませんか",
+            "采ませんか"
+          ],
+          "answer": 3,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「来ませんか」读「きませんか」，意思是邀请对方来。"
+          }
+        },
+        {
+          "number": 18,
+          "sourceNumber": 18,
+          "prompt": "きのうたなかさんと__あいました__。",
+          "options": [
+            "話いました",
+            "書いました",
+            "見いました",
+            "会いました"
+          ],
+          "answer": 4,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「会いました」读「あいました」，意思是见了面，原形是「会う」。"
+          }
+        },
+        {
+          "number": 19,
+          "sourceNumber": 19,
+          "prompt": "いもうとと__おなじ__ふくをかいました。",
+          "options": [
+            "同じ",
+            "回じ",
+            "冋じ",
+            "固じ"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「おなじ」的写法是「同じ」，表示相同。按本卷四项的实际排列选第 1 项。"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "問題3　文脈規定",
+      "kind": "vocab",
+      "instruction": "（　）に入れるのに最もよいものを一つ選びなさい。",
+      "passages": [],
+      "questions": [
+        {
+          "number": 20,
+          "sourceNumber": 20,
+          "prompt": "わたしのへやはこの（　）の2かいです。",
+          "options": [
+            "アパート",
+            "エレベーター",
+            "プール",
+            "エアコン"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「アパート」表示公寓住宅。"
+          }
+        },
+        {
+          "number": 21,
+          "sourceNumber": 21,
+          "prompt": "さとうさんはギターをじょうずに（　）。",
+          "options": [
+            "あそびます",
+            "ききます",
+            "うたいます",
+            "ひきます"
+          ],
+          "answer": 4,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "弹奏吉他等弦乐器用「弾く」。"
+          }
+        },
+        {
+          "number": 22,
+          "sourceNumber": 22,
+          "prompt": "テーブルにおさらとはしを（　）ください。",
+          "options": [
+            "とって",
+            "たべて",
+            "ならべて",
+            "あらって"
+          ],
+          "answer": 3,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「並べる」表示把若干东西排列起来。"
+          }
+        },
+        {
+          "number": 23,
+          "sourceNumber": 23,
+          "prompt": "けさそうじをしたらへやは（　）です。",
+          "options": [
+            "きたない",
+            "くらい",
+            "きれい",
+            "あかるい"
+          ],
+          "answer": 3,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "这里的「きれい」指打扫后干净整洁。"
+          }
+        },
+        {
+          "number": 24,
+          "sourceNumber": 24,
+          "prompt": "きょうは500（　）およぎました。",
+          "options": [
+            "グラム",
+            "メートル",
+            "ばん",
+            "ど"
+          ],
+          "answer": 2,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「メートル」是长度单位“米”。"
+          }
+        },
+        {
+          "number": 25,
+          "sourceNumber": 25,
+          "prompt": "えきからたいしかんまでの（　）をかいてください。",
+          "options": [
+            "てがみ",
+            "きっぷ",
+            "ちず",
+            "しゃしん"
+          ],
+          "answer": 3,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「地図」用于查看地点和路线。"
+          }
+        },
+        {
+          "number": 26,
+          "sourceNumber": 26,
+          "prompt": "うるさいからテレビを（　）ください。",
+          "options": [
+            "つけて",
+            "けして",
+            "あけて",
+            "しめて"
+          ],
+          "answer": 2,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "关掉电视或电灯用「消す」，て形是「消して」。"
+          }
+        },
+        {
+          "number": 27,
+          "sourceNumber": 27,
+          "prompt": "きょうは（　）がふいています。",
+          "options": [
+            "ゆき",
+            "はれ",
+            "くもり",
+            "かぜ"
+          ],
+          "answer": 4,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「風が吹く」表示刮风。"
+          }
+        },
+        {
+          "number": 28,
+          "sourceNumber": 28,
+          "prompt": "はこにりんごが（　）あります。",
+          "options": [
+            "ななつ",
+            "いつつ",
+            "むっつ",
+            "よっつ"
+          ],
+          "answer": 2,
+          "passage": -1,
+          "complete": true,
+          "figure": "apples",
+          "solution": {
+            "meaning": "盒子里有五个苹果。",
+            "reason": "图中有五个苹果。数一般物品可以用「～つ」，五个读「いつつ」。",
+            "notes": {
+              "1": "七つ，七个",
+              "2": "五つ，五个",
+              "3": "六つ，六个",
+              "4": "四つ，四个"
+            }
+          }
+        },
+        {
+          "number": 29,
+          "sourceNumber": 29,
+          "prompt": "めがねはつくえの（　）にあります。",
+          "options": [
+            "うえ",
+            "よこ",
+            "そば",
+            "した"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "figure": "desk",
+          "solution": {
+            "meaning": "眼镜放在桌子上。",
+            "reason": "以桌子为参照物，眼镜在桌面上。表示位置时，用「物品＋の＋方位词＋にあります」。",
+            "notes": {
+              "1": "上，上方",
+              "2": "横，侧面",
+              "3": "旁边、附近",
+              "4": "下，下方"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "問題4　言い換え類義",
+      "kind": "vocab",
+      "instruction": "次の文とだいたい同じ意味の文を一つ選んでください。",
+      "passages": [],
+      "questions": [
+        {
+          "number": 30,
+          "sourceNumber": 30,
+          "prompt": "まいばんくにのかぞくにでんわします。",
+          "options": [
+            "よるはときどきくにのかぞくにでんわします。",
+            "あさはいつもくにのかぞくにでんわします。",
+            "よるはいつもくにのかぞくにでんわします。",
+            "あさはときどきくにのかぞくにでんわします。"
+          ],
+          "answer": 3,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「毎晩」表示每天夜里。"
+          }
+        },
+        {
+          "number": 31,
+          "sourceNumber": 31,
+          "prompt": "このまちにはゆうめいなたてものがあります。",
+          "options": [
+            "このまちにはゆうめいなおちゃがあります。",
+            "このまちにはゆうめいなこうえんがあります。",
+            "このまちにはゆうめいなビルがあります。",
+            "このまちにはゆうめいなケーキがあります。"
+          ],
+          "answer": 3,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「有名」表示广为人知。"
+          }
+        },
+        {
+          "number": 32,
+          "sourceNumber": 32,
+          "prompt": "このえいがはおもしろくなかったです。",
+          "options": [
+            "このえいがはたのしかったです。",
+            "このえいがはつまらなかったです。",
+            "このえいがはながかったです。",
+            "このえいがはみじかかったです。"
+          ],
+          "answer": 2,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「おもしろくなかった」表示没有意思，和「つまらなかった」同义。"
+          }
+        },
+        {
+          "number": 33,
+          "sourceNumber": 33,
+          "prompt": "たんじょうびは６がつ1５にちです。",
+          "options": [
+            "6がつ15にテストがはじまりました。",
+            "6がつ15にけっこんしました。",
+            "6がつ15にくにへかえりました。",
+            "6がつ15にうまれました。"
+          ],
+          "answer": 4,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "生日是出生的日期，日语用「～に生まれる」说明出生在哪天。"
+          }
+        },
+        {
+          "number": 34,
+          "sourceNumber": 34,
+          "prompt": "にねんまえにきょうとへいきました。",
+          "options": [
+            "おととしきょうとへいきました。",
+            "きょねんきょうとへいきました。",
+            "おとといきょうとへいきました。",
+            "きのうきょうとへいきました。"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「二年前」也就是「おととし」，即前年。"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "問題1　文法形式の判断",
+      "kind": "grammar",
+      "instruction": "（　）に入れるのに最もよいものを一つ選びなさい。",
+      "passages": [],
+      "questions": [
+        {
+          "number": 35,
+          "sourceNumber": 35,
+          "prompt": "日本（　）ラーメンはおいしいです。",
+          "options": [
+            "の",
+            "に",
+            "へ",
+            "を"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「の」连接两个名词，让前面的名词限定后面的名词。"
+          }
+        },
+        {
+          "number": 36,
+          "sourceNumber": 36,
+          "prompt": "私にはきょうだいが二人います。弟（　）妹です。",
+          "options": [
+            "は",
+            "と",
+            "も",
+            "か"
+          ],
+          "answer": 2,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「弟と妹」完整列举两个人，用「と」并列。"
+          }
+        },
+        {
+          "number": 37,
+          "sourceNumber": 37,
+          "prompt": "山下「田中さん（　）きのうどこかに出かけましたか。」\n田中「いえ、いえにいました。」",
+          "options": [
+            "を",
+            "は",
+            "で",
+            "に"
+          ],
+          "answer": 2,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「は」提示话题，也可突出与另一种情况的对比。"
+          }
+        },
+        {
+          "number": 38,
+          "sourceNumber": 38,
+          "prompt": "(タクシーで)\nA「つぎのかどをみぎ（　）まがってください。」\nB「わかりました。」",
+          "options": [
+            "か",
+            "が",
+            "や",
+            "に"
+          ],
+          "answer": 4,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「右に曲がる」表示向右转，「に」标明方向。"
+          }
+        },
+        {
+          "number": 39,
+          "sourceNumber": 39,
+          "prompt": "きのう、私はひとり（　）えいがを見に行きました。",
+          "options": [
+            "は",
+            "を",
+            "が",
+            "で"
+          ],
+          "answer": 4,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「一人で」表示独自进行动作。"
+          }
+        },
+        {
+          "number": 40,
+          "sourceNumber": 40,
+          "prompt": "山下「今日パーティーがありますから、田中さん（　）来てください。」\n田中「ありがとうございます。」",
+          "options": [
+            "で",
+            "や",
+            "に",
+            "も"
+          ],
+          "answer": 4,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「も」把另一个对象也纳入相同的范围。"
+          }
+        },
+        {
+          "number": 41,
+          "sourceNumber": 41,
+          "prompt": "田中「このぼうしは山田さん（　）ですか。」\n山田「はい。」",
+          "options": [
+            "か",
+            "は",
+            "や",
+            "の"
+          ],
+          "answer": 4,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "句末的「の」代指已经提到的东西，表示归山田所有。"
+          }
+        },
+        {
+          "number": 42,
+          "sourceNumber": 42,
+          "prompt": "駅までタクシーで1000円（　）です。",
+          "options": [
+            "も",
+            "など",
+            "ぐらい",
+            "ごろ"
+          ],
+          "answer": 3,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「ぐらい」跟在数量或时间后面，表示大致的程度或时长。"
+          }
+        },
+        {
+          "number": 43,
+          "sourceNumber": 43,
+          "prompt": "Ａ「さよなら」\nB「さよなら。また（　）」",
+          "options": [
+            "今日",
+            "来週",
+            "今月",
+            "おととい"
+          ],
+          "answer": 2,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「来週」表示下个星期，与「先週」「今週」区分。"
+          }
+        },
+        {
+          "number": 44,
+          "sourceNumber": 44,
+          "prompt": "私の母は50さいです。父は55さいです。母は父（　）5さいわかいです。",
+          "options": [
+            "のほうが",
+            "から",
+            "より",
+            "まで"
+          ],
+          "answer": 3,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「より」标出比较的基准，相当于“比……”。"
+          }
+        },
+        {
+          "number": 45,
+          "sourceNumber": 45,
+          "prompt": "子供「いただきます。」\n母「あ、食べる（　）手を洗いましょう。」",
+          "options": [
+            "のあとに",
+            "あとに",
+            "のまえに",
+            "まえに"
+          ],
+          "answer": 4,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「～前に」表示在某动作发生以前，前面的动词用辞书形。"
+          }
+        },
+        {
+          "number": 46,
+          "sourceNumber": 46,
+          "prompt": "Ａ「東京でもゆきがふりますか。」\nＢ「ええ、ふりますよ。でも、きょねんはあまり（　）。」",
+          "options": [
+            "ふりませんでした",
+            "ふりません",
+            "ふります",
+            "ふりました"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「降りませんでした」是「降る」的过去否定礼貌形式。"
+          }
+        },
+        {
+          "number": 47,
+          "sourceNumber": 47,
+          "prompt": "(川で)\nA「見てください。小さな魚がたくさん（　）よ。」\nB「本当ですね。30ぴきくらいいますね。」",
+          "options": [
+            "およぎます",
+            "およぎました",
+            "およいでいます",
+            "およぎません"
+          ],
+          "answer": 3,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「泳ぐ」的て形是「泳いで」，接「います」描述眼前正在游泳的情景。"
+          }
+        },
+        {
+          "number": 48,
+          "sourceNumber": 48,
+          "prompt": "中川「田中さんのそのカメラはいいですね。どこでかいましたか。」\n田中「いえ、これは兄に（　）。」",
+          "options": [
+            "もらいました",
+            "あげました",
+            "うりました",
+            "かいました"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「もらう」从接受者的角度说明收到了某物，接在て形后表示得到别人的帮助。"
+          }
+        },
+        {
+          "number": 49,
+          "sourceNumber": 49,
+          "prompt": "たまごりょうりのじょうずなつくりかたを（　）読みました。",
+          "options": [
+            "何かへ",
+            "何に",
+            "何も",
+            "何かで"
+          ],
+          "answer": 4,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "「何か」表示某种未指明的东西，「で」标记手段或来源。"
+          }
+        },
+        {
+          "number": 50,
+          "sourceNumber": 50,
+          "prompt": "(電話で)\n本田「はい、本田です。」\n北山「あ、北山花子です。すみません、（　）。」\n本田「はい。ちょっとまってくださいね。」",
+          "options": [
+            "ひろこさんをおねがいします",
+            "ひろこさんと話しませんか",
+            "ひろこさんをください",
+            "ひろこさんとはなしますか"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "reason": "打电话请对方找某人时，可以说「人名＋をお願いします」。"
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "問題2　文の組み立て",
+      "kind": "grammar",
+      "instruction": "言葉を並べ替え、★に入るものを一つ選びなさい。",
+      "passages": [],
+      "questions": [
+        {
+          "number": 51,
+          "sourceNumber": 51,
+          "prompt": "（店で）\n田中「すみません。くだもの　＿＿　＿＿　★　＿＿　か。」\n店の人「こちらです。」",
+          "options": [
+            "に",
+            "あります",
+            "は",
+            "どこ"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "order": [
+              3,
+              4,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "number": 52,
+          "sourceNumber": 52,
+          "prompt": "A「山下は？」\nB「となりのへやで　＿＿　＿＿　★　＿＿　しています。」",
+          "options": [
+            "を",
+            "れんしゅう",
+            "の",
+            "ギター"
+          ],
+          "answer": 2,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "order": [
+              4,
+              3,
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "number": 53,
+          "sourceNumber": 53,
+          "prompt": "A「会社　＿＿　＿＿　★　＿＿　行っていますか。」\nB「わたしは歩いて行っています。」",
+          "options": [
+            "何",
+            "で",
+            "へ",
+            "は"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "order": [
+              3,
+              4,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "number": 54,
+          "sourceNumber": 54,
+          "prompt": "山田「ジョンさん、しゅくだいはぜんぶおわりましたか。」\nジョン「いいえ、まだです。ここ　＿＿　＿＿　★　＿＿、さいごのもんだいはむずかしいです。」",
+          "options": [
+            "かんたんでした",
+            "まで",
+            "は",
+            "が"
+          ],
+          "answer": 1,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "order": [
+              2,
+              3,
+              1,
+              4
+            ]
+          }
+        },
+        {
+          "number": 55,
+          "sourceNumber": 55,
+          "prompt": "（本屋で）\nヤン「わたしはこの本をかいます。アンナさんはどんな本がいいですか。」\nアンナ「わたしはもう少し　＿＿　＿＿　★　＿＿　がいいです。」",
+          "options": [
+            "が",
+            "本",
+            "かんたんな",
+            "日本語"
+          ],
+          "answer": 3,
+          "passage": -1,
+          "complete": true,
+          "solution": {
+            "order": [
+              4,
+              1,
+              3,
+              2
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "問題3　文章の文法",
+      "kind": "grammar",
+      "instruction": "文章全体の内容を考えて、指定された番号に入るものを一つ選びなさい。",
+      "passages": [
+        "日本で勉強している学生が「すてきな店」のぶんしょうをかいて、クラスの皆の前で読みました。ケンさんのぶんしょうわたしはすしがすきです。日本にはたくさんすし屋がありますね。私の国にはすし屋がありませんから、今とてもうれしいです。日本に【56】いろいろな店で食べました。学校の前の店は安くておいしいです。すしがすきな人は、いっしょに【57】。\n(2)ミンジさんのぶんしょうわたしは駅のちかくの本屋がすきです。えきのちかくの本屋\n【58】大きい店です。外国の本も売っています。私の国のも【59】。そして、私がすきなりょうりの本も多いです。【60】、本はいつもえきのちかくの本屋で買います。みなさんはすきな本屋がありますか。\nがありますか。"
+      ],
+      "questions": [
+        {
+          "number": 56,
+          "sourceNumber": 56,
+          "prompt": "【56】に入るものはどれですか。",
+          "options": [
+            "行くから",
+            "来てから",
+            "行ってから",
+            "来るから"
+          ],
+          "answer": 2,
+          "passage": 0,
+          "complete": true,
+          "solution": {
+            "reason": "「～てから」以到来为时间起点，再说明后面的变化。"
+          }
+        },
+        {
+          "number": 57,
+          "sourceNumber": 57,
+          "prompt": "【57】に入るものはどれですか。",
+          "options": [
+            "行きましたか",
+            "行っていませんか",
+            "行きませんか",
+            "行っていますか"
+          ],
+          "answer": 3,
+          "passage": 0,
+          "complete": true,
+          "solution": {
+            "reason": "「～ませんか」用否定疑问形式发出邀请。"
+          }
+        },
+        {
+          "number": 58,
+          "sourceNumber": 58,
+          "prompt": "【58】に入るものはどれですか。",
+          "options": [
+            "は",
+            "と",
+            "の",
+            "か"
+          ],
+          "answer": 1,
+          "passage": 0,
+          "complete": true,
+          "solution": {
+            "reason": "「駅の近くの本屋」是要介绍的店，用「は」提出话题，再说明这家店很大。"
+          }
+        },
+        {
+          "number": 59,
+          "sourceNumber": 59,
+          "prompt": "【59】に入るものはどれですか。",
+          "options": [
+            "あります",
+            "います",
+            "読みます",
+            "します"
+          ],
+          "answer": 1,
+          "passage": 0,
+          "complete": true,
+          "solution": {
+            "reason": "「あります」可表达事物存在或某种经历。"
+          }
+        },
+        {
+          "number": 60,
+          "sourceNumber": 60,
+          "prompt": "【60】に入るものはどれですか。",
+          "options": [
+            "だから",
+            "それから",
+            "では",
+            "でも"
+          ],
+          "answer": 1,
+          "passage": 0,
+          "complete": true,
+          "solution": {
+            "reason": "「だから」承接前面的理由，再引出结论。"
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "問題4　内容理解・短文",
+      "kind": "reading",
+      "instruction": "次の文章を読んで、問いに対する答えとして最もよいものを一つ選びなさい。",
+      "passages": [
+        "わたしは、今日、友だちと買い物に行きます。3か月前に見た映画のDVDがほしかったからです。買ったDVDは、友だちや姉といっしょに見ます。\nらです。買ったDVDは、友だちや姉といっしょに見ます。",
+        "わたしのへやには、テーブルが一つ、いすが2つと本だなが一つあります。本がたくさんありますから、もっと大きい本だながほしいです。",
+        "森さんの机の上に、山口先生のメモと本があります。\n森さん\nクラスで使う本を中川先生にかりました。5ページを25枚コピーしてください。コピーは南さんにわたしてください。本はわたしがあしたかえしますから、わたしの机の上においてください。\n山口"
+      ],
+      "questions": [
+        {
+          "number": 61,
+          "sourceNumber": 61,
+          "prompt": "「わたし」は今日、なにをしましたか。",
+          "options": [
+            "姉とDVDを買いに行きました。",
+            "姉と映画を見に行きました。",
+            "友だちと映画を見に行きました。",
+            "友だちとDVDを買いに行きました。"
+          ],
+          "answer": 4,
+          "passage": 0,
+          "complete": true,
+          "solution": {
+            "reason": "时间线有三段。三个月前看过电影，今天和朋友买这部电影的DVD，买回去以后才和朋友、姐姐一起看。",
+            "excerpt": "わたしは、今日、友だちと買い物に行きます。"
+          }
+        },
+        {
+          "number": 62,
+          "sourceNumber": 62,
+          "prompt": "今のへやはどれですか。",
+          "options": [
+            "図4",
+            "図3",
+            "図1",
+            "図2"
+          ],
+          "answer": 2,
+          "passage": 1,
+          "complete": true,
+          "figure": "rooms",
+          "solution": {
+            "meaning": "哪幅图是现在的房间？",
+            "reason": "先确认房间里的桌椅数量，再核对书架。文中说有一张桌子、两把椅子和一个装着很多书的书架，这些条件同时指向「図3」。"
+          }
+        },
+        {
+          "number": 63,
+          "sourceNumber": 63,
+          "prompt": "森さんはコピーをした後で、本をどうしますか。",
+          "options": [
+            "山口先生の机の上におきます。",
+            "南さんにわたします。",
+            "クラスで使います。",
+            "中川先生にかえします。"
+          ],
+          "answer": 1,
+          "passage": 2,
+          "complete": true,
+          "solution": {
+            "reason": "题目限定「コピーをした後」。复印结束后的指示是把书放在山口老师的桌上，留意「机の上」这个位置。",
+            "excerpt": "森さんの机の上に、山口先生のメモと本があります。"
+          }
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "問題5　内容理解・中文",
+      "kind": "reading",
+      "instruction": "次の文章を読んで、問いに対する答えとして最もよいものを一つ選びなさい。",
+      "passages": [
+        "きのうのよるはおそくまでしごとをしました。とてもつかれました。しごとのあと、電車で帰りました。家の近くの駅で電車をおりました。外は雨でしたが、わたしはかさがありませんでした。\nとてもこまりました。駅の人がわたしを見て、「あのこの中のかさをつかってください。」と言いました。はこのなかにはかさが3本ありました。わたしは「えっ、いいんですか。」と聞きました。駅の人は「あれは「みなのかさです」。おかねはいりません。あした、あのはこにかえしてください。」と言いました。わたしは「わかりました。ありがとうございます。」と言って、かさをかりてかえりました。\nとてもこまりました。駅の人がわたしを見て、「あのこの中のかさをつかってください。」と言いました。はこのなかにはかさが3本ありました。わたしは「えっ、いいんですか。」と聞きました。駅の人は「あれは「みなのかさです」。おかねはいりません。あした、あのはこにかえしてください。」と言いました。わたしは「わかりました。ありがとうございます。」と言って、かさをかりてかえりました。"
+      ],
+      "questions": [
+        {
+          "number": 64,
+          "sourceNumber": 64,
+          "prompt": "どうしてこまりましたか。",
+          "options": [
+            "かさがなかったから",
+            "おそい時間に駅についたから",
+            "しごとがたくさんあったから",
+            "とてもつかれたから"
+          ],
+          "answer": 1,
+          "passage": 0,
+          "complete": true,
+          "solution": {
+            "reason": "「どうして」问困扰的直接原因。当时需要避雨却没有伞，所以感到为难。"
+          }
+        },
+        {
+          "number": 65,
+          "sourceNumber": 65,
+          "prompt": "「わたし」はあしたどうしますか。",
+          "options": [
+            "かさをはこの中に入れます。",
+            "かさを駅の人にわたします。",
+            "お金をはこの中にいれます。",
+            "お金を駅の人にわたします。"
+          ],
+          "answer": 1,
+          "passage": 0,
+          "complete": true,
+          "solution": {
+            "reason": "「あした」把时间推进到第二天。留意归还的动作和位置，明天要把伞放进箱子里。"
+          }
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "問題6　情報検索",
+      "kind": "reading",
+      "instruction": "次の文章を読んで、問いに対する答えとして最もよいものを一つ選びなさい。",
+      "passages": [
+        "やす\tあらきや\n安い!\t朝8：00~夜9:00\n(電話：012-34-5678)\ne7 C6\not\t6月11日(月)～14日(木)\n安い!\tさとう128円トイレットベーパー490円\n6月15日（金）～18日（月)\n安い!\taL\nしょうゅ198円ティッシュペーパー290円\n2L0\n每週\n安い！\tやす\t月・火くだもの、魚、ジュース\n1\n水・木とうふ、にく、やさい\n金・王バン、ぎゅうにゅう、、やさい\n安い!\t朝8：00~夜9:00\n(電話：012-34-5678)\ne7 C6\not\t6月11日(月)～14日(木)\n安い!\tさとう128円トイレットベーパー490円\n6月15日（金）～18日（月)\n安い!\taL\nしょうゅ198円ティッシュペーパー290円\n2L0\n每週\n安い！\tやす\t月・火くだもの、魚、ジュース\n1\n水・木とうふ、にく、やさい\n金・王バン、ぎゅうにゅう、、やさい"
+      ],
+      "questions": [
+        {
+          "number": 66,
+          "sourceNumber": 66,
+          "prompt": "あらきやでトイレットペーパーとにくとやさいを同じ日に買いたいです。いつが安いですか。",
+          "options": [
+            "6月17日（日）と18日（月）",
+            "6月15日（金）と16日（土）",
+            "6月13日（水）と14日（木）",
+            "6月11日（月）と12日（火）"
+          ],
+          "answer": 3,
+          "passage": 0,
+          "complete": true,
+          "solution": {
+            "reason": "「同じ日に」要求肉和蔬菜同一天便宜。对照两类商品的优惠日期，重叠的是6月13日和14日。"
+          }
+        }
+      ]
+    }
+  ]
+}

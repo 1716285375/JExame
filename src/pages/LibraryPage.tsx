@@ -183,9 +183,8 @@ export function LibraryPage() {
 
       {empty ? (
         <section className="library-setup">
-          <h2>还没有本地题库</h2>
-          <p>把题库的 <code>manifest.json</code> 和 <code>papers/</code> 放进 <code>public/content/</code>，然后重新加载。</p>
-          <p>如果手里是单个 JSON 文件，请按项目 README 中的步骤导入。</p>
+          <h2>暂时无法读取题库</h2>
+          <p>请重新加载页面。本地运行时，检查 <code>public/content/</code> 下是否有 <code>manifest.json</code> 和 <code>papers/</code>。</p>
         </section>
       ) : <section aria-label="真题题库">
         <div className="section-heading">

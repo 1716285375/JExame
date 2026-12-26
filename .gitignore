@@ -1,5 +1,5 @@
-# The repository contains the application only. Keep local source material,
-# imported papers, reports, credentials and build outputs out of the index.
+# Only track the app, its published question bank and the files listed below.
+# Source PDFs, OCR output, local packs, reports and credentials stay private.
 /*
 !/.gitignore
 !/.gitattributes
@@ -16,6 +16,7 @@
 !/src/**/*.ts
 !/src/**/*.tsx
 !/src/**/*.css
+!/src/styles/spelling.woff2
 /src/**/*.local.*
 /src/**/__pycache__/
 /src/**/node_modules/
@@ -23,6 +24,19 @@
 !/public/
 /public/*
 !/public/favicon.svg
+!/public/content/
+/public/content/*
+!/public/content/manifest.json
+!/public/content/papers/
+/public/content/papers/*
+!/public/content/papers/n[1-5]-20[0-9][0-9]-00.json
+!/public/content/papers/n[1-5]-20[0-9][0-9]-07.json
+!/public/content/papers/n[1-5]-20[0-9][0-9]-12.json
+!/public/content/figures/
+/public/content/figures/*
+!/public/content/figures/apples.png
+!/public/content/figures/desk.png
+!/public/content/figures/rooms.png
 
 !/scripts/
 /scripts/*
@@ -31,3 +45,14 @@
 !/docs/
 /docs/*
 !/docs/content.md
+!/docs/demo/
+/docs/demo/*
+!/docs/demo/practice.gif
+!/docs/demo/library.png
+!/docs/demo/reading.png
+
+!/.github/
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/pages.yml

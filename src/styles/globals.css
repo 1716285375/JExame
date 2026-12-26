@@ -507,6 +507,11 @@ u { text-decoration-thickness: .09em; text-underline-offset: .18em; text-decorat
 }
 
 /* Keep the nonstandard characters in spelling distractors as selectable text. */
+@font-face {
+  font-family: "JExame Spelling";
+  src: url("./spelling.woff2") format("woff2");
+  font-display: block;
+}
 .spelling-text {
   font-family: "JExame Spelling", "Yu Gothic", "Meiryo", "Noto Sans JP", sans-serif;
   font-feature-settings: "ccmp" 1;

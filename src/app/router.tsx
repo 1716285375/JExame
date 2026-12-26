@@ -1,43 +1,56 @@
-import { useEffect, useState } from 'react';
+import { useSyncExternalStore } from 'react';
 
-type Listener = () => void;
-const listeners = new Set<Listener>();
+// A GitHub Pages project serves only its base URL. Keep deep links in the hash
+// there, and preserve the existing /exam/... URLs at the local server root.
+const base = import.meta.env.BASE_URL;
+const useHash = base !== '/';
 
-function emit() {
-  listeners.forEach((l) => l());
+function hrefFor(to: string) {
+  if (!useHash) return to;
+  return to === '/' ? base : base + '#' + to;
 }
 
-export function navigate(to: string) {
-  if (to === window.location.pathname + window.location.search) return;
-  window.history.pushState({}, '', to);
-  emit();
+function currentRoute() {
+  const { pathname, search, hash } = window.location;
+  if (useHash) return hash.startsWith('#/') ? hash.slice(1) : '/';
+  return pathname + search;
 }
 
-export function useRoute(): string {
-  const [path, setPath] = useState(() => window.location.pathname);
-  useEffect(() => {
-    const update = () => setPath(window.location.pathname);
-    listeners.add(update);
-    window.addEventListener('popstate', update);
-    return () => {
-      listeners.delete(update);
-      window.removeEventListener('popstate', update);
-    };
-  }, []);
-  return path;
+const listeners = new Set<() => void>();
+
+function subscribe(update: () => void) {
+  listeners.add(update);
+  window.addEventListener('popstate', update);
+  window.addEventListener('hashchange', update);
+  return () => {
+    listeners.delete(update);
+    window.removeEventListener('popstate', update);
+    window.removeEventListener('hashchange', update);
+  };
+}
+
+export function navigate(to: string, replace = false) {
+  if (to === currentRoute()) return;
+  if (replace) window.history.replaceState({}, '', hrefFor(to));
+  else window.history.pushState({}, '', hrefFor(to));
+  listeners.forEach((update) => update());
+  window.scrollTo({ top: 0 });
+}
+
+export function useRoute() {
+  return useSyncExternalStore(subscribe, currentRoute);
 }
 
 export function Link(props: React.AnchorHTMLAttributes<HTMLAnchorElement> & { to: string }) {
   const { to, onClick, children, ...rest } = props;
   return (
     <a
-      href={to}
+      href={hrefFor(to)}
       onClick={(e) => {
         onClick?.(e);
         if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
         e.preventDefault();
         navigate(to);
-        window.scrollTo({ top: 0 });
       }}
       {...rest}
     >

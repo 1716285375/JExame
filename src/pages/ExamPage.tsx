@@ -4,31 +4,12 @@ import { kindNames } from '../content/types';
 import { useEffect, useMemo, useState } from 'react';
 import { ArrowLeft, ArrowRight, CheckCircle2, XCircle, HelpCircle, BookOpen, ListChecks } from 'lucide-react';
 import { flatten, loadPaper, type FlatQuestion, type Paper } from '../content/types';
-import { Link } from '../app/router';
+import { Link, navigate } from '../app/router';
 import { statOf, useProgress } from '../state/progress';
 
-function useQueryNumber(fallback: number) {
-  const [num, setNum] = useState(() => {
-    const raw = new URLSearchParams(window.location.search).get('q');
-    const n = raw ? Number(raw) : NaN;
-    return Number.isFinite(n) ? n : fallback;
-  });
-  useEffect(() => {
-    const onPop = () => {
-      const raw = new URLSearchParams(window.location.search).get('q');
-      const n = raw ? Number(raw) : NaN;
-      setNum(Number.isFinite(n) ? n : fallback);
-    };
-    window.addEventListener('popstate', onPop);
-    return () => window.removeEventListener('popstate', onPop);
-  }, [fallback]);
-  return [num, setNum] as const;
-}
-
-export function ExamPage({ paperId }: { paperId: string }) {
+export function ExamPage({ paperId, current }: { paperId: string; current: number }) {
   const [paper, setPaper] = useState<Paper | null>(null);
   const [error, setError] = useState('');
-  const [current, setCurrent] = useQueryNumber(0);
   const answers = useProgress((s) => s.answers);
   const record = useProgress((s) => s.record);
 
@@ -61,10 +42,7 @@ export function ExamPage({ paperId }: { paperId: string }) {
   const setIndex = (i: number) => {
     const target = questions[i];
     if (!target) return;
-    setCurrent(target.number);
-    window.scrollTo({ top: 0 });
-    const url = `/exam/${paperId}?q=${target.number}`;
-    window.history.replaceState({}, '', url);
+    navigate(`/exam/${paperId}?q=${target.number}`, true);
   };
 
   if (error) {
